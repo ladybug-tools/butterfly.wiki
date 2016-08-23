@@ -4,7 +4,9 @@ Thank you for helping us with testing the beta version of Butterfly. The current
 
 ## 1. Install OpenFOAM
 
-In order to use butterfly you need to install OpenFOAM for Windows.The current release of buttefly works with **OpenFOAM v1606+** which can be downloaded from [this page](http://www.openfoam.com/download/release-history.php). Once you downloaded the file follow the installation instruction form [this page](http://www.openfoam.com/download/install-windows.php) and make sure OpenFOAM is installed on your machine correctly.
+In order to use butterfly you need to install OpenFOAM for Windows.The current release of buttefly works with **OpenFOAM v1606+** which can be downloaded from [this page](http://www.openfoam.com/download/release-history.php). Once you downloaded the file follow the installation instruction form [this page](http://www.openfoam.com/download/install-windows.php).
+
+**Read [OpenFOAM installation procedure and prerequisites](http://www.openfoam.com/download/txt/openfoam-windows-readme_v1606+.txt) carefully and make sure that OpenFOAM is installed correctly before moving forward. You won't be able to run CFD analysis if OpenFOAM is not installed correctly.**
 
 ## 2. Install Butterfly
 Butterfly is still in very early stages of development and will be updated frequently. Hence we tried to develop a workflow that you can easily update the installation on your machine frequently from inside Grasshopper. To get started with the installation download [this grasshopper definition](https://github.com/mostaphaRoudsari/Butterfly/blob/master/plugin/grasshopper/samplefiles/installer.gh?raw=true). There is a single component inside the file that downloads butterfly files to your computer. The files are consisted of butterfly source code and butterfly userobjects.
