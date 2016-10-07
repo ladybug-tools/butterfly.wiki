@@ -22,7 +22,7 @@ First time that you open the file it will try to download and install the files 
 
 Once the download is completed successfully you should see butterfly tab added to Grasshopper.
 
-![butterfly.png](./img/butterflytab.png)
+![butterfly.png](./img/butterflytab.PNG)
 
 
 <sub>If you don't see the tab or all the components close Grasshopper and run `UnloadGrasshopperPlugin` command in Rhino. Then run `Grasshopper` command again.</sub>
