@@ -1,4 +1,4 @@
-![butterfly](./img/butterfly.png)
+![butterfly](./img/butterfly.PNG)
 
 ## 1. [Getting Started with Butterfly](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly)
 
