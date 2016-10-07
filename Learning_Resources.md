@@ -6,7 +6,7 @@
 - **[Introduction to Environmental Aerodynamics](https://flexiblemodeling2016.files.wordpress.com/2016/03/introduction-aerodynamic-enviroment.pdf)**<sup>[1](#footnote)</sup>
 - **[Discomfort Due to Wind Near Buildings](https://flexiblemodeling2016.files.wordpress.com/2016/03/j-gandemer_discomfort-due-to-wind-near-buildings.pdf)**<sup>[1](#footnote)</sup>
 - **[Pedestrian Wind Environment around Buildings](https://flexiblemodeling2016.files.wordpress.com/2016/03/pedestrian-wind-environment-around-buildings.pdf)**<sup>[1](#footnote)</sup>
-- **[Wind Flow Patterns about Buildings](ttps://flexiblemodeling2016.files.wordpress.com/2016/03/wind-flow-patterns-about-buildings.pdf)**<sup>[1](#footnote)</sup>
+- **[Wind Flow Patterns about Buildings](https://flexiblemodeling2016.files.wordpress.com/2016/03/wind-flow-patterns-about-buildings.pdf)**<sup>[1](#footnote)</sup>
 
 ### CFD and OpenFOAM
 
