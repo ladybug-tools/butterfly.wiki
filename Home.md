@@ -1,4 +1,4 @@
-![butterfly](https://raw.githubusercontent.com/mostaphaRoudsari/Butterfly/master/etc/graphics/icon/butterfly_100px.png)
+![butterfly](https://raw.githubusercontent.com/mostaphaRoudsari/Butterfly/master/etc/graphics/logo/butterfly_100px.png)
 
 ## 1. [Getting Started with Butterfly](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly)
 
@@ -14,6 +14,10 @@
 
 - [5. Do you Python?](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly#5-do-you-python)
 
-## 2. [Learning Resources](https://github.com/mostaphaRoudsari/Butterfly/wiki/Learning_Resources)
+## 2. [Learning Resources](https://github.com/mostaphaRoudsari/Butterfly/wiki/Learning-Resources)
 
-## 3. [API documentation](http://mostapharoudsari.github.io/Butterfly/doc/)
+## 3. API documentation
+
+- [butterfly](http://mostapharoudsari.github.io/Butterfly/doc/butterfly)
+
+- [butterfly_grasshopper](http://mostapharoudsari.github.io/Butterfly/doc/butterfly_grasshopper)
