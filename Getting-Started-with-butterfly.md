@@ -3,7 +3,7 @@
 Butterfly is a plugin for [Grasshopper3D](http://www.grasshopper3d.com/) (and pretty soon [DynamoBIM](http://dynamobim.org/)) that provides an interface to [OpenFOAM](http://www.openfoam.com/) for computational fluid dynamics (CFD) modeling. This page helps you to get started with the installation and testing the current development. We appreciate your comments in every aspect of the development. Let us know your thoughts on [github](https://github.com/mostaphaRoudsari/Butterfly/issues/new).
 
 ![installer](./img/residuals_1.png)
-<sub>Follow **[Ladybug Analysis Tools](https://twitter.com/ladybug_tool)or like [the page on Facebook](https://www.facebook.com/LadybugAnalysisTools/) to get the latest updates.</sub>
+<sub>Follow [Ladybug Analysis Tools](https://twitter.com/ladybug_tool) or like [the page on Facebook](https://www.facebook.com/LadybugAnalysisTools/) to get the latest updates.</sub>
 
 ## 1. Installing OpenFOAM
 
