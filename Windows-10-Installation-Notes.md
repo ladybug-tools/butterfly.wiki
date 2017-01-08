@@ -1,7 +1,36 @@
 ## Installation notes on Windows 10
 
-In order to install OpenFOAM correctly on Windows 10 you need to do the following:
+In order to install OpenFOAM and Butterfly correctly on Windows 10 you need to do the following:
 
-1. ...
-2. ...
-3. ...
+1. Install Openfoam (http://www.openfoam.com/download/release-history.php) and accept all installations.
+
+2. Install Grasshopper Phyton: drop down "phyton.gha" to grasshopper screen,
+
+3. Open Butterfly "install" file with grasshopper. It will take some to draw back all the component and script files.
+
+4. Open  "Docker Quick Start Terminal" as an administrator
+it will start "default",
+
+then write:
+
+cd /c/ 
+cd *x86* 
+cd ESI/OpenFOAM/1612/Windows/scripts 
+
+then write:
+
+docker load -i of_v1612plus_centos66.tar
+
+5. open: OF_Env_Create (on desktop) as administrator.
+
+6. run "Rhino" as "administrator", very very important(you can automate it with changing compatibility settings)
+
+lastly dont forget that: 
+
+I. Rhino units should be in "meters"(Butterfly does this, however you may need to do this, otherwise you may get snappyhexmesh error.
+
+II. On every restart of pc, first run OpenFOAM_start (on desktop) as sn administrator (we can automata this process but,
+
+we want user see if there is something wrong)
+
+thats it, there will be a tutorial video soon!!!
