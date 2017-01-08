@@ -2,7 +2,7 @@
 
 In order to install OpenFOAM and Butterfly correctly on Windows 10 you need to do the following:
 
-I. Install Openfoam (http://www.openfoam.com/download/release-history.php) and accept all installations.
+I. Install OpenFoam (http://www.openfoam.com/download/release-history.php) and accept all installations.
 
 II. Install Grasshopper Phyton: drop down "phyton.gha"(http://www.food4rhino.com/app/ghpython) to grasshopper screen,
 
