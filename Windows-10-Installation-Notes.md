@@ -24,9 +24,9 @@ docker load -i of_v1612plus_centos66.tar
 
 press enter, it will load OF into docker.
 
-5. Run "OF_Env_Create" (on desktop) as an administrator.
+ 5. Run "OF_Env_Create" (on desktop) as an administrator.
 
-6. Run "Rhino" as "administrator", very very important (you can automate it with changing compatibility settings-
+ 6. Run "Rhino" as "administrator", very very important (you can automate it with changing compatibility settings-
 https://github.com/ladybug-analysis-tools/butterfly/issues/142#issuecomment-270950371)
 
 lastly dont forget that: 
