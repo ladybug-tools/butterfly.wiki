@@ -2,14 +2,14 @@
 
 In order to install OpenFOAM and Butterfly correctly on Windows 10 you need to do the following:
 
-1. Install Openfoam (http://www.openfoam.com/download/release-history.php) and accept all installations.
+I. Install Openfoam (http://www.openfoam.com/download/release-history.php) and accept all installations.
 
-2. Install Grasshopper Phyton: drop down "phyton.gha" to grasshopper screen,
+II. Install Grasshopper Phyton: drop down "phyton.gha" to grasshopper screen,
 
-3. Open Butterfly "install" file (https://github.com/ladybug-analysis-tools/butterfly/blob/master/plugin/grasshopper/samplefiles/installer.gh) with grasshopper. 
+III. Open Butterfly "install" file (https://github.com/ladybug-analysis-tools/butterfly/blob/master/plugin/grasshopper/samplefiles/installer.gh) with grasshopper. 
 It will take some to draw back all the components and script files.
 
-4. Open  "Docker Quick Start Terminal" as an administrator
+IV. Open  "Docker Quick Start Terminal" as an administrator
 it will start "default",
 
 then write:
@@ -24,9 +24,9 @@ docker load -i of_v1612plus_centos66.tar
 
 press enter, it will load OF into docker.
 
- 5. Run "OF_Env_Create" (on desktop) as an administrator.
+V. Run "OF_Env_Create" (on desktop) as an administrator.
 
- 6. Run "Rhino" as "administrator", very very important (you can automate it with changing compatibility settings-
+VI. Run "Rhino" as "administrator", very very important (you can automate it with changing compatibility settings-
 https://github.com/ladybug-analysis-tools/butterfly/issues/142#issuecomment-270950371)
 
 lastly dont forget that: 
