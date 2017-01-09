@@ -1,4 +1,3 @@
-## **Installation notes for Windows 10 on Mac**
 
 The installation of OpenFOAM on Windows 10 on a Mac machine is possible through Bootcamp and Parallels.
 
