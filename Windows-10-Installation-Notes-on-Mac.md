@@ -11,7 +11,7 @@ OpenFOAM requires hardware virtualization to run. Although it is enabled by defa
 3. Click the lock to make changes.
 4. Select your Bootcamp partition.
 5. Click Restart.
-6. Find the OF_Container_start shortcut on your Desktop and open it as Administrator.
+6. Find the OpenFOAM_Start shortcut on your Desktop and open it as Administrator.
 Default should be stated as running on the docker console.
 
 ## **Using Parallels**
@@ -19,7 +19,7 @@ Default should be stated as running on the docker console.
 0. Prior to start your Windows 10 virtual machine, go to Settings, Hardware, CPU & Memory.
 1. Go to Advanced Settings and tick "Enable nested virtualization" and "Enable PMU virtualization".
 2. Start your Windows 10 virtual machine.
-3. Find the OF_Container_start shortcut on your Desktop and open it as Administrator.
+3. Find the OpenFOAM_Start shortcut on your Desktop and open it as Administrator.
 Default should be stated as running on the docker console.
 
 
