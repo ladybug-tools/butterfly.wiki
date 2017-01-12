@@ -14,12 +14,9 @@ it will start "default",
 
 then write:
 
-cd /c/ 
-  press enter 
-cd *x86* 
-  press enter
-cd ESI/OpenFOAM/1612/Windows/scripts 
-  press enter, then write:
+cd /c/*x86*/ESI/OpenFOAM/1612/Windows/scripts 
+  
+press enter, then write:
 
 docker load -i of_v1612plus_centos66.tar
 
