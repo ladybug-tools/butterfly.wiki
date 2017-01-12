@@ -15,7 +15,9 @@ it will start "default",
 then write:
 
 cd /c/ 
+
 cd *x86* 
+
 cd ESI/OpenFOAM/1612/Windows/scripts 
 
 press enter,then write:
