@@ -12,8 +12,11 @@ IV. Open  "Docker Quick Start Terminal" as an administrator
 it will start "default",
 
 then write:
+
 cd /c/
+
 cd *x86*
+
 cd ESI/OpenFOAM/1606/Windows/Scripts
   
 press enter, then write:
