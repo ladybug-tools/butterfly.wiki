@@ -12,12 +12,13 @@ IV. Open  "Docker Quick Start Terminal" as an administrator
 it will start "default",
 
 then write:
-
-cd /c/*x86*/ESI/OpenFOAM/1612/Windows/scripts 
+cd /c/
+cd *x86*
+cd ESI/OpenFOAM/1606/Windows/Scripts
   
 press enter, then write:
 
-docker load -i of_v1612plus_centos66.tar
+docker load -i of_v1606plus_centos66.tar
 
 press enter, it will load OF into docker.
 
