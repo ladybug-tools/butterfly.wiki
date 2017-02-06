@@ -13,11 +13,11 @@ it will start "default",
 
 then write:
 
-cd `/c/`
+`cd /c/`
 
-cd `*x86*`
+`cd *x86*`
 
-cd `ESI/OpenFOAM/1606/Windows/Scripts`
+`cd ESI/OpenFOAM/1606/Windows/Scripts`
   
 press enter, then write:
 
