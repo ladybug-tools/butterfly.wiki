@@ -13,15 +13,15 @@ it will start "default",
 
 then write:
 
-cd /c/
+cd `/c/`
 
-cd *x86*
+cd `*x86*`
 
-cd ESI/OpenFOAM/1606/Windows/Scripts
+cd `ESI/OpenFOAM/1606/Windows/Scripts`
   
 press enter, then write:
 
-docker load -i of_v1606plus_centos66.tar
+`docker load -i of_v1606plus_centos66.tar`
 
 press enter, it will load OF into docker.
 
