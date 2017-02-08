@@ -7,10 +7,10 @@
 3. Download Butterfly by downloading the "installer.gh" file from [this link](https://github.com/ladybug-analysis-tools/butterfly/blob/master/plugin/grasshopper/samplefiles).
 
 4. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window, type the following commands and hit enter after each line item:
-> cd /c/ 
-> cd *x86*
-> cd ESI/OpenFOAM/1606/Windows/Scripts
-> docker load -i of_v1606plus_centos66.tar
+> * cd /c/ 
+> * cd *x86*
+> * cd ESI/OpenFOAM/1606/Windows/Scripts
+> * docker load -i of_v1606plus_centos66.tar
 
 5. Keep "Docker Quick Start Terminal" open, then go to your desktop and find an icon for "OF_Env_Create". Right click on "OF_Env_Create" and select "Run as administrator. A new terminal will open and Autorun commands to install OpenFoam. Once installation is completed the terminal will close on it's own.
 
