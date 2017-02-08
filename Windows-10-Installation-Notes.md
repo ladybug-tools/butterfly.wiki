@@ -6,26 +6,22 @@
 
 3. Download Butterfly by downloading the "installer.gh" file from [this link](https://github.com/ladybug-analysis-tools/butterfly/blob/master/plugin/grasshopper/samplefiles).
 
-4. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window you can type the following commands to start OpenFoam:
-> * Write: cd /c/ 
-> * Press Enter
-> * Write: cd *x86*
-> * Press Enter
-> * Write: cd ESI/OpenFOAM/1606/Windows/Scripts
-> * Press Enter  
-> * Write: docker load -i of_v1606plus_centos66.tar
+4. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window, type the following commands and hit enter after each line item:
+> * cd /c/ 
+> * cd *x86*
+> * cd ESI/OpenFOAM/1606/Windows/Scripts
+> * docker load -i of_v1606plus_centos66.tar
 
 5. Keep "Docker Quick Start Terminal" open, then go to your desktop and find an icon for "OF_Env_Create". Right click on "OF_Env_Create" and select "Run as administrator. A new terminal will open and Autorun commands to install OpenFoam. Once installation is completed the terminal will close on it's own.
 
 6. Run "Rhino" as "administrator", very very important (you can automate it with changing compatibility settings-
 https://github.com/ladybug-analysis-tools/butterfly/issues/142#issuecomment-270950371)
 
-Other Helpful Tips
+## Other Helpful Tips
 
-I. Rhino units should be in "meters"(Butterfly does this, however you may need to do this, otherwise you may get snappyhexmesh error.
+1. Rhino units should be set to "meters". Butterfly should autocorrect units, however if you receive an error, then you may need to manually change units.
 
-II. On every restart of pc, first run "OpenFOAM_start" (on desktop) as sn administrator (we can automate this process but,
+2. Note that you must select "OpenFOAM_start" on your desktop and right-click to "Run as Administrator" after each computer restart. You must have OpenFoam running in the background prior to running a CFD simulation using Rhino and Butterfly. 
 
-we want user to see if there is something wrong)
 
-thats it, there will be a tutorial video soon!!!
+Tutorial video coming soon!!!
