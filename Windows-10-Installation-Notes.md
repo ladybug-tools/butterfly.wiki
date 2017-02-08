@@ -1,6 +1,4 @@
-# **Tips for Installing OpenFoam in Windows 10**
-
-In order to install OpenFOAM and Butterfly correctly on Windows 10 you need to do the following:
+# **Installing OpenFoam on a PC using Windows 10**
 
 1. Visit the [OpenFOAM for Windows](http://www.openfoam.com/download/release-history.php) site and scroll down to v1606 files. There will be three installation files, download all three and run the "Installer.exe" file.
 
@@ -9,7 +7,7 @@ In order to install OpenFOAM and Butterfly correctly on Windows 10 you need to d
 3. Download Butterfly by downloading the "installer.gh" file from [this link](https://github.com/ladybug-analysis-tools/butterfly/blob/master/plugin/grasshopper/samplefiles).
 
 4. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window you can type the following commands to start OpenFoam:
-* Write: cd /c/ 
+>* Write: cd /c/ 
 * Press Enter
 * Write: cd *x86*
 * Press Enter
