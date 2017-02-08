@@ -14,9 +14,9 @@
 
 - [Do you Python?](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly#5-do-you-python)
 
-## 2. Installation notes for Windows 10 users
+## 2. Installation Notes for Windows 10 Users
 
-- [ Windows](https://github.com/mostaphaRoudsari/Butterfly/wiki/Windows-10-Installation-Notes)
+- [ PC](https://github.com/mostaphaRoudsari/Butterfly/wiki/Windows-10-Installation-Notes)
 
 - [ Mac](https://github.com/mostaphaRoudsari/Butterfly/wiki/Windows-10-Installation-Notes-on-Mac)
 
