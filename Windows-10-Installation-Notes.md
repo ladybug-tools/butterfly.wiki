@@ -1,6 +1,6 @@
 # **Installing OpenFoam on a PC using Windows 10**
 
-1. Visit the [OpenFOAM for Windows](http://www.openfoam.com/download/release-history.php) site and scroll down to v1606 files. There will be three installation files, download all three and run the "Installer.exe" file.
+1. Visit the [OpenFOAM for Windows](http://www.openfoam.com/download/release-history.php) site and scroll down to v1612 files. There will be three installation files, download and run the "Installer.exe" file.
 
 2. If you do not have Grasshopper Python already installed, then download it from [this link](http://www.food4rhino.com/app/ghpython). Drag and drop the downloaded file to grasshopper screen.
 
