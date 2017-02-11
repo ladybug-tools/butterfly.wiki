@@ -8,14 +8,13 @@
 
 4. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window, type the following commands and hit enter after each line item:
 > * cd /c/ 
-> * cd *x86*
-> * cd ESI/OpenFOAM/1606/Windows/Scripts
-> * docker load -i of_v1606plus_centos66.tar
+> * cd *x86*         (or 'Program Files (x86)')
+> * cd ESI/OpenFOAM/1612/Windows/Scripts
+> * docker load -i of_v1612plus_centos66.tar
 
 5. Keep "Docker Quick Start Terminal" open, then go to your desktop and find an icon for "OF_Env_Create". Right click on "OF_Env_Create" and select "Run as administrator. A new terminal will open and Autorun commands to install OpenFoam. Once installation is completed the terminal will close on it's own.
 
-6. Run "Rhino" as "administrator", very very important (you can automate it with changing compatibility settings-
-https://github.com/ladybug-analysis-tools/butterfly/issues/142#issuecomment-270950371)
+6. Run "Rhino" as "administrator", very very important . You can automate it with changing [compatibility settings](https://github.com/ladybug-analysis-tools/butterfly/issues/142#issuecomment-270950371)
 
 ## Other Helpful Tips
 
