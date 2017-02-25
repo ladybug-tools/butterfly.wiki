@@ -2,32 +2,50 @@
 
 ## 1. Getting Started with Butterfly
 
-- [ Introduction](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly#0-introduction)
+### 1.1. Grasshopper
 
-- [Installing OpenFOAM](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly#1-installing-openfoam)
+- [ Introduction](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#0-introduction)
 
-- [Installing Butterfly](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly#2-installing-butterfly)
+- [Installing OpenFOAM](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#1-installing-openfoam)
 
-- [Getting Started with Butterfly](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly#3-getting-started-with-butterfly)
+- [Installing Butterfly](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#2-installing-butterfly)
 
-- [Comments, suggestions, bugs](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly#4-comments-suggestions-bugs)
+- [Getting Started with Butterfly](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#3-getting-started-with-butterfly)
 
-- [Do you Python?](https://github.com/mostaphaRoudsari/Butterfly/wiki/Getting-Started-with-butterfly#5-do-you-python)
+- [Comments, suggestions, bugs](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#4-comments-suggestions-bugs)
+
+- [Do you Python?](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#5-do-you-python)
+
+### 1.2. Dynamo
+
+- [ Introduction](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#0-introduction)
+
+- [Installing OpenFOAM](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#1-installing-openfoam)
+
+- [Installing Butterfly](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-installing-butterfly)
+
+- [Getting Started with Butterfly](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#3-getting-started-with-butterfly)
+
+- [Comments, suggestions, bugs](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#4-comments-suggestions-bugs)
+
+- [Do you Python?](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#5-do-you-python)
 
 ## 2. Installation Notes for Windows 10 Users
 
-- [ PC](https://github.com/mostaphaRoudsari/Butterfly/wiki/Windows-10-Installation-Notes)
+- [ PC](https://github.com/ladybug-analysis-tools/butterfly/wiki/Windows-10-Installation-Notes)
 
-- [ Mac](https://github.com/mostaphaRoudsari/Butterfly/wiki/Windows-10-Installation-Notes-on-Mac)
+- [ Mac](https://github.com/ladybug-analysis-tools/butterfly/wiki/Windows-10-Installation-Notes-on-Mac)
 
 ## 3. Learning Resources
 
-- [Architectural Aerodynamics](https://github.com/mostaphaRoudsari/Butterfly/wiki/Learning-Resources#architectural-aerodynamics)
+- [Architectural Aerodynamics](https://github.com/ladybug-analysis-tools/butterfly/wiki/Learning-Resources#architectural-aerodynamics)
 
-- [CFD and OpenFOAM](https://github.com/mostaphaRoudsari/Butterfly/wiki/Learning-Resources#cfd-and-openfoam)
+- [CFD and OpenFOAM](https://github.com/ladybug-analysis-tools/butterfly/wiki/Learning-Resources#cfd-and-openfoam)
 
 ## 4. API documentation
 
-- [butterfly](http://mostapharoudsari.github.io/Butterfly/doc/butterfly)
+- [butterfly](http://ladybug-analysis-tools.github.io/butterfly/doc/butterfly/)
 
-- [butterfly_grasshopper](http://mostapharoudsari.github.io/Butterfly/doc/butterfly_grasshopper)
+- [butterfly_grasshopper](http://ladybug-analysis-tools.github.io/butterfly/doc/butterfly_grasshopper/)
+
+- [butterfly_dynamo](http://ladybug-analysis-tools.github.io/butterfly/doc/butterfly_dynamo/)
