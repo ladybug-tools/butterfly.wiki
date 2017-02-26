@@ -11,6 +11,8 @@ In order to use butterfly you need to install [OpenFOAM for Windows](http://www.
 
 **You need to use an administrative account which has no white spaces in the username.**
 
+If you are using Windows 10 please follow [those steps](https://github.com/ladybug-analysis-tools/butterfly/wiki/Windows-10-Installation-Notes).
+
 **Read [OpenFOAM installation procedure and prerequisites](http://www.openfoam.com/download/txt/openfoam-windows-readme_v1612+.txt) carefully and make sure that OpenFOAM is installed correctly before moving forward. You won't be able to run CFD analysis if OpenFOAM is not installed correctly.**
 
 ![OpenFOAM for Windows](./img/openfoam_for_Windows.PNG)
