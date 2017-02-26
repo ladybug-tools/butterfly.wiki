@@ -16,7 +16,7 @@ In order to use butterfly you need to install [OpenFOAM for Windows](http://www.
 ![OpenFOAM for Windows](./img/openfoam_for_Windows.PNG)
 
 
-## 2. Installing Butterfly
+## 2.1. Installing Butterfly
 You can install butterfly from Dynamo package manager. In Dynamo click on `Packages` tab and select `Search for a Package...`.
 
 ![installer](./img/install_butterfly_dynamo.png)
@@ -28,6 +28,11 @@ Search for butterfly and install the latest version.
 Once the installation is completed successfully you should see butterfly tab added to Dynamo.
 
 ![butterfly.png](./img/butterflytab_dynamo.png)
+
+## 2.2. Installing MeshToolkit
+Butterfly is using `MeshToolkit` package to mesh the geometries. At some point MeshToolkit will be installed with Dynamo's installation. Until then you need to install MeshToolkit separately following the similar steps as [2.1](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-1-installing-butterfly).
+
+![installer](./img/install_meshtoolkit_dynamo.png)
 
 ## 3. Getting Started with Butterfly
 **In order to use Butterfly you need to run Revit as an administrator otherwise you will get an error when you're trying to create a butterfly case.** If you're not using an admin account close Dynamo and Revit and run it as administrator.

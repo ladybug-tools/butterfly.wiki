@@ -22,7 +22,9 @@
 
 - [Installing OpenFOAM](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#1-installing-openfoam)
 
-- [Installing Butterfly](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-installing-butterfly)
+- [Installing Butterfly](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-1-installing-butterfly)
+
+- [Installing MeshToolkit](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-2-installing-meshtoolkit)
 
 - [Getting Started with Butterfly](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#3-getting-started-with-butterfly)
 
