@@ -1,7 +1,7 @@
 
 The installation of OpenFOAM on Windows 10 on a Mac machine is possible through Bootcamp and Parallels.
 
-OpenFOAM requires hardware virtualization to run. Although it is enabled by default on most PCs, Mac machines require an additional step once you are through with the [Windows 10 Installation Notes](https://github.com/ladybug-analysis-tools/butterfly/wiki/Windows-10-Installation-Notes).
+OpenFOAM requires hardware virtualization to run. Although it is enabled by default on most PCs, Mac machines require an additional step once you are through with the [Windows 10 Installation Notes](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes).
 
 ## **Using Bootcamp**
 

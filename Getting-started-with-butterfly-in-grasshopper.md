@@ -3,7 +3,7 @@
 Butterfly is a plugin for [Grasshopper3D](http://www.grasshopper3d.com/) (and pretty soon [DynamoBIM](http://dynamobim.org/)) that provides an interface to [OpenFOAM](http://www.openfoam.com/) for computational fluid dynamics (CFD) modeling. This page helps you to get started with the installation and testing the current development. We appreciate your comments in every aspect of the development. Let us know your thoughts on [github](https://github.com/mostaphaRoudsari/Butterfly/issues/new).
 
 ![installer](./img/residuals_1.png)
-<sub>Follow [Ladybug Analysis Tools](https://twitter.com/ladybug_tools) on twitter or like [the page on Facebook](https://www.facebook.com/LadybugAnalysisTools/) to get the latest updates.</sub>
+<sub>Follow [Ladybug Tools](https://twitter.com/ladybug_tools) on twitter or like [the page on Facebook](https://www.facebook.com/LadybugTools/) to get the latest updates.</sub>
 
 ## 1. Installing OpenFOAM
 
@@ -28,7 +28,7 @@ Once the download is completed successfully you should see butterfly tab added t
 <sub>If you don't see the tab or all the components close Grasshopper and run `UnloadGrasshopperPlugin` command in Rhino. Then run `Grasshopper` command again.</sub>
 
 ## 3. Getting Started with Butterfly
-A number of sample files are [available on GitHub](https://github.com/ladybug-analysis-tools/butterfly/tree/master/plugin/grasshopper/samplefiles) which demonstrate different approaches to use butterfly. Here we cover the two most typical workflows for preparing you model in Butterfly. The process of meshing and running the analysis is the same for both workflows.
+A number of sample files are [available on GitHub](https://github.com/ladybug-tools/butterfly/tree/master/plugin/grasshopper/samplefiles) which demonstrate different approaches to use butterfly. Here we cover the two most typical workflows for preparing you model in Butterfly. The process of meshing and running the analysis is the same for both workflows.
 
 ### 3.1. Preparing the case
 First step is to prepare the OpenFOAM case folder. The process is explained for outdoor and indoor analysis separately.
@@ -53,7 +53,7 @@ There are two required steps for meshing in butterfly which follows OpenFOAM sta
 
 Use `decomposeParDict` component to run `snappyHexMesh` in parallel. Butterfly currently supports `scotch` and `simple` modes.
 
-<sub>Check [these discussions](https://github.com/ladybug-analysis-tools/butterfly/issues?q=label%3A%22OpenFOAM+installation+issues%22+is%3Aclosed) for troubleshooting in case you get an error message.</sub>
+<sub>Check [these discussions](https://github.com/ladybug-tools/butterfly/issues?q=label%3A%22OpenFOAM+installation+issues%22+is%3Aclosed) for troubleshooting in case you get an error message.</sub>
 
 ![](./img/meshing.png)
 
@@ -65,7 +65,7 @@ Use `snappyHexMeshDict` component to set-up the parameters for snappyHexMesh. Th
 
 ### 3.3. Running the Case
 #### 3.3.1 Creating a Recipe
-The next step before running the analysis is to use pick the right recipe for your analysis. Currently, Butterfly supports two recipes. `Steady Incompressible` recipe uses `simpleFoam` and `Heat Transfer` recipe uses `buoyantBoussinesqSimpleFoam`. You can customize `turbulenceProperties`, `fvSchemes`, `fvSolution`, `residualControl` and `relaxationFactors` for each recipe. You can also create your own recipe [by writing a new class](https://github.com/ladybug-analysis-tools/butterfly/issues/169#issuecomment-275928581).
+The next step before running the analysis is to use pick the right recipe for your analysis. Currently, Butterfly supports two recipes. `Steady Incompressible` recipe uses `simpleFoam` and `Heat Transfer` recipe uses `buoyantBoussinesqSimpleFoam`. You can customize `turbulenceProperties`, `fvSchemes`, `fvSolution`, `residualControl` and `relaxationFactors` for each recipe. You can also create your own recipe [by writing a new class](https://github.com/ladybug-tools/butterfly/issues/169#issuecomment-275928581).
 
 ![recipe](./img/recipe.png)
 

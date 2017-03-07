@@ -1,9 +1,9 @@
 ## 0. Introduction
 
-Butterfly is python library to create and execute OpenFOAM cases. This page discusses how you can use butterfly from the Butterfly plugin for [Dynamo](http://dynamobim.org/). We appreciate your comments. Let us know your thoughts on [github](https://github.com/ladybug-analysis-tools/butterfly/issues/new).
+Butterfly is python library to create and execute OpenFOAM cases. This page discusses how you can use butterfly from the Butterfly plugin for [Dynamo](http://dynamobim.org/). We appreciate your comments. Let us know your thoughts on [github](https://github.com/ladybug-tools/butterfly/issues/new).
 
 ![installer](./img/indoor_cfd_study_dynamo_butterfly_2.png)
-<sub>Follow [Ladybug Analysis Tools](https://twitter.com/ladybug_tools) on twitter or like [the page on Facebook](https://www.facebook.com/LadybugAnalysisTools/) to get the latest updates.</sub>
+<sub>Follow [Ladybug Tools](https://twitter.com/ladybug_tools) on twitter or like [the page on Facebook](https://www.facebook.com/LadybugTools/) to get the latest updates.</sub>
 
 ## 1. Installing OpenFOAM
 
@@ -11,7 +11,7 @@ In order to use butterfly you need to install [OpenFOAM for Windows](http://www.
 
 **You need to use an administrative account which has no white spaces in the username.**
 
-If you are using Windows 10 please follow [those steps](https://github.com/ladybug-analysis-tools/butterfly/wiki/Windows-10-Installation-Notes).
+If you are using Windows 10 please follow [those steps](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes).
 
 **Read [OpenFOAM installation procedure and prerequisites](http://www.openfoam.com/download/txt/openfoam-windows-readme_v1612+.txt) carefully and make sure that OpenFOAM is installed correctly before moving forward. You won't be able to run CFD analysis if OpenFOAM is not installed correctly.**
 
@@ -32,7 +32,7 @@ Once the installation is completed successfully you should see butterfly tab add
 ![butterfly.png](./img/butterflytab_dynamo.png)
 
 ## 2.2. Installing MeshToolkit
-Butterfly is using `MeshToolkit` package to mesh the geometries. At some point MeshToolkit will be installed with Dynamo's installation. Until then you need to install MeshToolkit separately following the similar steps as [2.1](https://github.com/ladybug-analysis-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-1-installing-butterfly).
+Butterfly is using `MeshToolkit` package to mesh the geometries. At some point MeshToolkit will be installed with Dynamo's installation. Until then you need to install MeshToolkit separately following the similar steps as [2.1](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-1-installing-butterfly).
 
 ![installer](./img/install_meshtoolkit_dynamo.png)
 
@@ -59,7 +59,7 @@ There are two required steps for meshing in butterfly which follows OpenFOAM sta
 
 Use `decomposeParDict` component to run `snappyHexMesh` in parallel. Butterfly currently supports `scotch` and `simple` modes.
 
-<sub>Check [these discussions](https://github.com/ladybug-analysis-tools/butterfly/issues?q=label%3A%22OpenFOAM+installation+issues%22+is%3Aclosed) for troubleshooting in case you get an error message.</sub>
+<sub>Check [these discussions](https://github.com/ladybug-tools/butterfly/issues?q=label%3A%22OpenFOAM+installation+issues%22+is%3Aclosed) for troubleshooting in case you get an error message.</sub>
 
 ![](./img/meshing_dynamo.png)
 
@@ -71,7 +71,7 @@ Use `snappyHexMeshDict` component to set-up the parameters for snappyHexMesh. Th
 
 ### 3.3. Running the Case
 #### 3.3.1 Creating a Recipe
-The next step before running the analysis is to use pick the right recipe for your analysis. Currently, Butterfly supports two recipes. `Steady Incompressible` recipe uses `simpleFoam` and `Heat Transfer` recipe uses `buoyantBoussinesqSimpleFoam`. You can customize `turbulenceProperties`, `fvSchemes`, `fvSolution`, `residualControl` and `relaxationFactors` for each recipe. You can also create your own recipe [by writing a new class](https://github.com/ladybug-analysis-tools/butterfly/issues/169#issuecomment-275928581).
+The next step before running the analysis is to use pick the right recipe for your analysis. Currently, Butterfly supports two recipes. `Steady Incompressible` recipe uses `simpleFoam` and `Heat Transfer` recipe uses `buoyantBoussinesqSimpleFoam`. You can customize `turbulenceProperties`, `fvSchemes`, `fvSolution`, `residualControl` and `relaxationFactors` for each recipe. You can also create your own recipe [by writing a new class](https://github.com/ladybug-tools/butterfly/issues/169#issuecomment-275928581).
 
 ![recipe](./img/recipe_dynamo.png)
 
@@ -105,7 +105,7 @@ You can also use other tools outside of Dynamo to visualize the results. The ima
 
 We need your input on almost everything! How do you like the current workflow? How do you think the workflow can be improved? What are your thoughts on default boundary conditions? Do you have a set of boundary conditions that you think we should add to the library? What will be your wish for the next release?
 
-Please [open an issue](https://github.com/ladybug-analysis-tools/butterfly/issues) for your comments, suggestions and bug reports so other users can also add their inputs. We will get back to you as soon as we can.
+Please [open an issue](https://github.com/ladybug-tools/butterfly/issues) for your comments, suggestions and bug reports so other users can also add their inputs. We will get back to you as soon as we can.
 
 ## 5. Do you Python?
-Butterfly also has a [Python API](http://ladybug-analysis-tools.github.io/butterfly/doc/butterfly/) which lets you to create your own components or modify the butterfly case with typing a couple of lines. Here is the API documentation. You can double click on any of the components to see an example! I will try to provide more examples in the near future.
+Butterfly also has a [Python API](http://ladybug-tools.github.io/butterfly/doc/butterfly/) which lets you to create your own components or modify the butterfly case with typing a couple of lines. Here is the API documentation. You can double click on any of the components to see an example! I will try to provide more examples in the near future.
