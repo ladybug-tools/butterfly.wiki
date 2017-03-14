@@ -1,6 +1,6 @@
 ## 0. Introduction
 
-Butterfly is a plugin for [Grasshopper3D](http://www.grasshopper3d.com/) (and pretty soon [DynamoBIM](http://dynamobim.org/)) that provides an interface to [OpenFOAM](http://www.openfoam.com/) for computational fluid dynamics (CFD) modeling. This page helps you to get started with the installation and testing the current development. We appreciate your comments in every aspect of the development. Let us know your thoughts on [github](https://github.com/mostaphaRoudsari/Butterfly/issues/new).
+Butterfly is a plugin for [Grasshopper3D](http://www.grasshopper3d.com/) and [DynamoBIM](http://dynamobim.org/)) that provides an interface to [OpenFOAM](http://www.openfoam.com/) for computational fluid dynamics (CFD) modeling. This page helps you to get started with the installation and testing the current development. We appreciate your comments in every aspect of the development. Let us know your thoughts on [github](https://github.com/mostaphaRoudsari/Butterfly/issues/new).
 
 ![installer](./img/residuals_1.png)
 <sub>Follow [Ladybug Tools](https://twitter.com/ladybug_tools) on twitter or like [the page on Facebook](https://www.facebook.com/LadybugTools/) to get the latest updates.</sub>
@@ -14,7 +14,7 @@ In order to use butterfly you need to install [OpenFOAM for Windows](http://www.
 ![OpenFOAM for Windows](./img/openfoam_for_Windows.PNG)
 
 ## 2. Installing Butterfly
-Butterfly is still in very early stages of development and will be updated frequently, therefore, we tried to develop a workflow that you can easily update the installation on your machine frequently from inside Grasshopper. To get started with the installation download [this grasshopper definition](https://github.com/mostaphaRoudsari/Butterfly/blob/master/plugin/grasshopper/samplefiles/installer.gh?raw=true). There is a single component inside the file that downloads butterfly files to your computer. The files consist of butterfly source code and butterfly userobjects.
+Butterfly is still in very early stages of development and will be updated frequently, therefore, we tried to develop a workflow that you can easily update the installation on your machine frequently from inside Grasshopper. To get started with the installation download [this grasshopper definition](https://github.com/ladybug-tools/butterfly-plus/blob/master/plugin/grasshopper/samplefiles/installer.gh?raw=true). There is a single component inside the file that downloads butterfly files to your computer. The files consist of butterfly source code and butterfly userobjects.
 
 ![installer](./img/installer.png)
 
@@ -28,7 +28,7 @@ Once the download is completed successfully you should see butterfly tab added t
 <sub>If you don't see the tab or all the components close Grasshopper and run `UnloadGrasshopperPlugin` command in Rhino. Then run `Grasshopper` command again.</sub>
 
 ## 3. Getting Started with Butterfly
-A number of sample files are [available on GitHub](https://github.com/ladybug-tools/butterfly/tree/master/plugin/grasshopper/samplefiles) which demonstrate different approaches to use butterfly. Here we cover the two most typical workflows for preparing you model in Butterfly. The process of meshing and running the analysis is the same for both workflows.
+A number of sample files are [available on GitHub](https://github.com/ladybug-tools/butterfly-plus/tree/master/plugin/grasshopper/samplefiles) which demonstrate different approaches to use butterfly. Here we cover the two most typical workflows for preparing you model in Butterfly. The process of meshing and running the analysis is the same for both workflows.
 
 ### 3.1. Preparing the case
 First step is to prepare the OpenFOAM case folder. The process is explained for outdoor and indoor analysis separately.
@@ -38,7 +38,7 @@ The outdoor analysis workflow lets you create an OpenFOAM case from a wind tunne
 
 ![Wind Tunnel Preparation](./img/00_create_windtunnel.png)
 
-Download the Grasshopper definition for outdoor analysis from [this link](https://github.com/mostaphaRoudsari/Butterfly/blob/master/plugin/grasshopper/samplefiles/outdoor_airflow.gh?raw=true) or check the case folder [here](https://github.com/mostaphaRoudsari/Butterfly/tree/master/etc/OpenFOAM_Sample_Files/outdoor_airflow) on GitHub.
+Download the Grasshopper definition for outdoor analysis from [this link](https://github.com/ladybug-tools/butterfly-plus/blob/master/plugin/grasshopper/samplefiles/outdoor_airflow.gh?raw=true) or check the case folder [here](https://github.com/ladybug-tools/butterfly/tree/master/etc/OpenFOAM_Sample_Files/outdoor_airflow) on GitHub.
 
 
 #### 3.1.2 Indoor analysis
@@ -46,7 +46,7 @@ For indoor cases, you need to create the butterfly geometries for each group of 
 
 ![Create butterfly geometries](./img/00_create_butterfly_surfaces.png)
 
-Download the Grasshopper file for indoor analysis from [this link](https://github.com/mostaphaRoudsari/Butterfly/blob/master/plugin/grasshopper/samplefiles/indoor_airflow.gh?raw=true) or check the case folder [here](https://github.com/mostaphaRoudsari/Butterfly/tree/master/etc/OpenFOAM_Sample_Files/indoor_airflow) on GitHub.
+Download the Grasshopper file for indoor analysis from [this link](https://github.com/ladybug-tools/butterfly-plus/blob/master/plugin/grasshopper/samplefiles/indoor_airflow.gh?raw=true) or check the case folder [here](https://github.com/ladybug-tools/butterfly/tree/master/etc/OpenFOAM_Sample_Files/indoor_airflow) on GitHub.
 
 ### 3.2. Meshing
 There are two required steps for meshing in butterfly which follows OpenFOAM standard workflow. The first step is `blockMesh` which is followed by running `snappyHexMesh`. Before running the meshing components you need to have the OpenFOAM docker container running otherwise you will receive an error. You may need to run the Rhino and OpenFoam container as an administrator.
@@ -102,7 +102,7 @@ You can also use other tools outside of Grasshopper to visualize the results. Th
 
 We need your input on almost everything! How do you like the current workflow? How do you think the workflow can be improved? What are your thoughts on default boundary conditions? Do you have a set of boundary conditions that you think we should add to the library? What will be your wish for the next release?
 
-Please [open an issue](https://github.com/mostaphaRoudsari/Butterfly/issues) for your comments, suggestions and bug reports so other users can also add their inputs. We will get back to you as soon as we can.
+Please [open an issue](https://github.com/ladybug-tools/butterfly/issues) for your comments, suggestions and bug reports so other users can also add their inputs. We will get back to you as soon as we can.
 
 ## 5. Do you Python?
-Butterfly also has a [Python API](http://mostapharoudsari.github.io/Butterfly/doc/) which lets you to create your own components or modify the butterfly case with typing a couple of lines. Here is the API documentation. You can double click on any of the components to see an example! I will try to provide more examples in the near future.
+Butterfly also has a [Python API](http://ladybug-tools.github.io/butterfly/doc/butterfly/) which lets you to create your own components or modify the butterfly case with typing a couple of lines. Here is the API documentation. You can double click on any of the components to see an example! I will try to provide more examples in the near future.
