@@ -1,31 +1,34 @@
-## 0. Introduction
+## 1. Introduction
 
-Butterfly is a plugin for [Grasshopper3D](http://www.grasshopper3d.com/) and [DynamoBIM](http://dynamobim.org/)) that provides an interface to [OpenFOAM](http://www.openfoam.com/) for computational fluid dynamics (CFD) modeling. This page helps you to get started with the installation and testing the current development. We appreciate your comments in every aspect of the development. Let us know your thoughts on [github](https://github.com/mostaphaRoudsari/Butterfly/issues/new).
+Butterfly is python library to create and execute OpenFOAM cases. This page discusses how you can use butterfly from the Butterfly plugin for [Grasshopper3D](http://www.grasshopper3d.com/). We appreciate your comments. Let us know your thoughts on [github](https://github.com/ladybug-tools/butterfly/issues/new).
 
 ![installer](./img/residuals_1.png)
 <sub>Follow [Ladybug Tools](https://twitter.com/ladybug_tools) on twitter or like [the page on Facebook](https://www.facebook.com/LadybugTools/) to get the latest updates.</sub>
 
-## 1. Installing OpenFOAM
-
-In order to use butterfly you need to install [OpenFOAM for Windows](http://www.openfoam.com/download/install-binary-windows.php).The current release of Butterfly works with **OpenFOAM v1612+** which can be downloaded from [this page](http://www.openfoam.com/download/release-history.php). Once you download the file, follow the installation instruction from [this page](http://www.openfoam.com/download/install-binary-windows.php).
-
-*Read [OpenFOAM installation procedure and prerequisites](http://www.openfoam.com/download/txt/openfoam-windows-readme_v1612+.txt) carefully and make sure that OpenFOAM is installed correctly before moving forward. You won't be able to run CFD analysis if OpenFOAM is not installed correctly.*
-
-![OpenFOAM for Windows](./img/openfoam_for_Windows.PNG)
+> In order to use butterfly you need to install `OpenFOAM for Windows` separately before installing butterfly. If you already haven't installed OpenFOAM [check the installation page for OpenFOAM](https://github.com/ladybug-tools/butterfly/wiki/OpenFOAM-for-Windows-Installation) and come back here once you have OpenFOAM installed.
 
 ## 2. Installing Butterfly
-Butterfly is still in very early stages of development and will be updated frequently, therefore, we tried to develop a workflow that you can easily update the installation on your machine frequently from inside Grasshopper. To get started with the installation download [this grasshopper definition](https://github.com/ladybug-tools/butterfly-plus/blob/master/plugin/grasshopper/samplefiles/installer.gh?raw=true). There is a single component inside the file that downloads butterfly files to your computer. The files consist of butterfly source code and butterfly userobjects.
+You can download butterfly for Grasshopper from [food4Rhino](http://www.food4rhino.com/app/ladybug-tools). Scroll to `Downloads` and download Butterfly latest release by clicking on Download button.
+
+![download butterfly](./img/install_butterfly_grasshopper.png)
+
+It will download a zip file. Extract the zip file locally. You should see files and folders below in the installation folder.
+
+![unzipped folder](./img/unzipped_folder.png)
+
+Open Rhino and Grasshopper and open the installer.gh file. There is a single component in the file which will copy all the files from the installation folder to assigned locations. The installer removes the current installation of butterfly if you have it already installed.
 
 ![installer](./img/installer.png)
 
-The first time that you open the file it will try to download and install the files on your machine automatically. Butterfly library will be downloaded under `C:\Users\[username]\AppData\Roaming\McNeel\Rhinoceros\5.0\scripts\butterfly` and userobjects will be copied to the userobjects folder. Default set up is under `C:\Users\[username]\AppData\Roaming\Grasshopper\UserObjects`.
+By default butterfly library will be copied to `C:\Users\[username]\AppData\Roaming\McNeel\Rhinoceros\5.0\scripts\butterfly` and userobjects will be copied to the userobjects folder `C:\Users\[username]\AppData\Roaming\Grasshopper\UserObjects`.
 
 Once the download is completed successfully you should see butterfly tab added to Grasshopper.
 
 ![butterfly.png](./img/butterflytab.PNG)
 
-
 <sub>If you don't see the tab or all the components close Grasshopper and run `UnloadGrasshopperPlugin` command in Rhino. Then run `Grasshopper` command again.</sub>
+
+> **In order to butterfly you must run Rhino as an administrator. If you haven't run Rhino as administrator, close Rhino and Grasshopper and run Rhino as administrator.**
 
 ## 3. Getting Started with Butterfly
 A number of sample files are [available on GitHub](https://github.com/ladybug-tools/butterfly-plus/tree/master/plugin/grasshopper/samplefiles) which demonstrate different approaches to use butterfly. Here we cover the two most typical workflows for preparing you model in Butterfly. The process of meshing and running the analysis is the same for both workflows.

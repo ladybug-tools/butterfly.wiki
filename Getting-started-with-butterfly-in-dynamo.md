@@ -1,22 +1,11 @@
-## 0. Introduction
+## 1. Introduction
 
 Butterfly is python library to create and execute OpenFOAM cases. This page discusses how you can use butterfly from the Butterfly plugin for [Dynamo](http://dynamobim.org/). We appreciate your comments. Let us know your thoughts on [github](https://github.com/ladybug-tools/butterfly/issues/new).
 
 ![installer](./img/indoor_cfd_study_dynamo_butterfly_2.png)
 <sub>Follow [Ladybug Tools](https://twitter.com/ladybug_tools) on twitter or like [the page on Facebook](https://www.facebook.com/LadybugTools/) to get the latest updates.</sub>
 
-## 1. Installing OpenFOAM
-
-In order to use butterfly you need to install [OpenFOAM for Windows](http://www.openfoam.com/download/install-binary-windows.php).The current release of Butterfly works with **OpenFOAM v1612+** which can be downloaded from [this page](http://www.openfoam.com/download/release-history.php). Once you download the file, follow the installation instruction from [this page](http://www.openfoam.com/download/install-binary-windows.php).
-
-**You need to use an administrative account which has no white spaces in the username.**
-
-If you are using Windows 10 please follow [those steps](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes).
-
-**Read [OpenFOAM installation procedure and prerequisites](http://www.openfoam.com/download/txt/openfoam-windows-readme_v1612+.txt) carefully and make sure that OpenFOAM is installed correctly before moving forward. You won't be able to run CFD analysis if OpenFOAM is not installed correctly.**
-
-![OpenFOAM for Windows](./img/openfoam_for_Windows.PNG)
-
+> In order to use butterfly you need to install `OpenFOAM for Windows` separately before installing butterfly. If you already haven't installed OpenFOAM [check the installation page for OpenFOAM](https://github.com/ladybug-tools/butterfly/wiki/OpenFOAM-for-Windows-Installation) and come back here once you have OpenFOAM installed.
 
 ## 2.1. Installing Butterfly
 You can install butterfly from Dynamo package manager. In Dynamo click on `Packages` tab and select `Search for a Package...`.
@@ -37,7 +26,7 @@ Butterfly is using `MeshToolkit` package to mesh the geometries. At some point M
 ![installer](./img/install_meshtoolkit_dynamo.png)
 
 ## 3. Getting Started with Butterfly
-**In order to use Butterfly you need to run Revit as an administrator otherwise you will get an error when you're trying to create a butterfly case.** If you're not using an admin account close Dynamo and Revit and run it as administrator.
+> **In order to use Butterfly you need to run Revit as an administrator otherwise you will get an error when you're trying to create a butterfly case.** If you're not using an admin account close Dynamo and Revit and run it as administrator.
 
 A number of sample files are available in the installation folder which demonstrate different approaches to use butterfly. Here we cover the two most typical workflows for preparing you model in Butterfly. The process of meshing and running the analysis is the same for both workflows.
 

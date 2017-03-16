@@ -1,12 +1,19 @@
 ![butterfly](https://raw.githubusercontent.com/mostaphaRoudsari/Butterfly/master/etc/graphics/logo/butterfly_100px.png)
 
-## 1. Getting Started with Butterfly
+# Getting Started with Butterfly
 
-### 1.1. Grasshopper
+## 1. Installing OpenFOAM
+- [Installing OpenFOAM](https://github.com/ladybug-tools/butterfly/wiki/OpenFOAM-for-Windows-Installation)
 
-- [ Introduction](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#0-introduction)
+### 1.1 Installation Notes for Windows 10 Users
 
-- [Installing OpenFOAM](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#1-installing-openfoam)
+- [PC](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes)
+
+- [Mac](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes-on-Mac)
+
+## 2. Installing Butterfly plugin
+### 2.1. Grasshopper
+- [Introduction](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#1-introduction)
 
 - [Installing Butterfly](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#2-installing-butterfly)
 
@@ -16,11 +23,9 @@
 
 - [Do you Python?](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#5-do-you-python)
 
-### 1.2. Dynamo
+### 2.2. Dynamo
 
-- [ Introduction](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#0-introduction)
-
-- [Installing OpenFOAM](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#1-installing-openfoam)
+- [Introduction](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#1-introduction)
 
 - [Installing Butterfly](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-1-installing-butterfly)
 
@@ -31,12 +36,6 @@
 - [Comments, suggestions, bugs](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#4-comments-suggestions-bugs)
 
 - [Do you Python?](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#5-do-you-python)
-
-## 2. Installation Notes for Windows 10 Users
-
-- [ PC](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes)
-
-- [ Mac](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes-on-Mac)
 
 ## 3. Learning Resources
 
