@@ -3,11 +3,13 @@
 1. If you haven't installed OpenFOAM already check the [OpenFOAM installation page] and install OpenFOAM.
 
 2. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window, type the following commands and hit enter after each line item:
-> * cd /c/ 
-> * cd 'Program Files (x86)'
-> * cd ESI/OpenFOAM/1612/Windows/Scripts
-> * docker load -i of_v1612plus_centos66.tar
 
+```bash
+cd /c/ 
+cd 'Program Files (x86)'
+cd ESI/OpenFOAM/1612/Windows/Scripts
+docker load -i of_v1612plus_centos66.tar
+```
 3. Keep `Docker Quick Start Terminal` open, then go to your desktop and find an icon for `OF_Env_Create`. Right click on `OF_Env_Create` and select `Run as administrator`. A new terminal will open which sets up the environment.
 
 4. Finally run `OpenFOAM_Start` as an admin and you should see a terminal similar to image below.
@@ -26,8 +28,12 @@
 
 run cmd.exe as administrator and execute this command:
 
-`bcdedit /set {current} hypervisorlaunchtype off`
+```cmd
+bcdedit /set {current} hypervisorlaunchtype off
+```
 
 If you need Hyper-V again, use this command:
 
-`bcdedit /set {current} hypervisorlaunchtype auto`
+```cmd
+bcdedit /set {current} hypervisorlaunchtype auto
+```
