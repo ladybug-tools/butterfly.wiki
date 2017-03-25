@@ -11,6 +11,9 @@
 ### CFD and OpenFOAM
 
 - **[OpenFOAM for beginners](http://jibranhaider.weebly.com/openfoam.html)** Workshop material and presentation by Jibran Haider.
+
+- **[Best Practice Guideline for the CFD Simulation of Flows in the Urban Environment](http://theairshed.com/pdf/COST%20732%20Best%20Practice%20Guideline%20May%202007.pdf)** Edited by: Jörg Franke, Antti Hellsten, Heinke Schlünzen, Bertrand Carissimo
+
 - **[CFD Basics](https://www.youtube.com/playlist?list=PLcOe4WUSsMkH6DLHpsYyveaqjKxnEnQqB)** YouTube palylist by József Nagy. He uses OpenFOAM in his tutorials to discuss CFD topics.
 
 - **[CFD intermediate](https://www.youtube.com/playlist?list=PLcOe4WUSsMkGPdwCpZfKcpn7w-EkgAMB8)** YouTube palylist by József Nagy. He uses OpenFOAM in his tutorials to discuss CFD topics.
