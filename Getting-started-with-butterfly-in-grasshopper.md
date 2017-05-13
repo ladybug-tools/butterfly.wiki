@@ -41,7 +41,7 @@ The outdoor analysis workflow lets you create an OpenFOAM case from a wind tunne
 
 ![Wind Tunnel Preparation](./img/00_create_windtunnel.png)
 
-Download the Grasshopper definition for outdoor analysis from [this link](https://github.com/ladybug-tools/butterfly-plus/blob/master/plugin/grasshopper/samplefiles/outdoor_airflow.gh?raw=true) or check the case folder [here](https://github.com/ladybug-tools/butterfly/tree/master/etc/OpenFOAM_Sample_Files/outdoor_airflow) on GitHub.
+Download the Grasshopper definition for outdoor analysis from [this link](https://github.com/ladybug-tools/butterfly-plus/blob/master/plugin/grasshopper/examplefiles/01_0_outdoor_airflow.gh?raw=true).
 
 
 #### 3.1.2 Indoor analysis
@@ -49,7 +49,7 @@ For indoor cases, you need to create the butterfly geometries for each group of 
 
 ![Create butterfly geometries](./img/00_create_butterfly_surfaces.png)
 
-Download the Grasshopper file for indoor analysis from [this link](https://github.com/ladybug-tools/butterfly-plus/blob/master/plugin/grasshopper/samplefiles/indoor_airflow.gh?raw=true) or check the case folder [here](https://github.com/ladybug-tools/butterfly/tree/master/etc/OpenFOAM_Sample_Files/indoor_airflow) on GitHub.
+Download the Grasshopper file for indoor analysis from [this link](https://github.com/ladybug-tools/butterfly-plus/blob/master/plugin/grasshopper/examplefiles/02_0_indoor_airflow.gh?raw=true).
 
 ### 3.2. Meshing
 There are two required steps for meshing in butterfly which follows OpenFOAM standard workflow. The first step is `blockMesh` which is followed by running `snappyHexMesh`. Before running the meshing components you need to have the OpenFOAM docker container running otherwise you will receive an error. You may need to run the Rhino and OpenFoam container as an administrator.
