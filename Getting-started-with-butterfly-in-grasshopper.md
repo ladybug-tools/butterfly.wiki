@@ -1,3 +1,9 @@
+### Read below or click on the image below to watch the video on YouTube
+
+[![Click to watch the video](https://img.youtube.com/vi/4KGeJokLeL8/0.jpg)](https://www.youtube.com/watch?v=4KGeJokLeL8&list=PLkjfDmSc5Orx2qJivQBA9Rgk2KAOiESmo)
+
+-----
+
 ## 1. Introduction
 
 Butterfly is python library to create and execute OpenFOAM cases. This page discusses how you can use butterfly from the Butterfly plugin for [Grasshopper3D](http://www.grasshopper3d.com/). We appreciate your comments. Let us know your thoughts on [github](https://github.com/ladybug-tools/butterfly/issues/new).
