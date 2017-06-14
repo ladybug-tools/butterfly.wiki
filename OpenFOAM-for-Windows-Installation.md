@@ -1,3 +1,9 @@
+### Read below or click on the image below to watch the video on YouTube
+
+[![Click to watch the video](https://img.youtube.com/vi/e90FyyfVbe0/0.jpg)](https://www.youtube.com/playlist?list=PLkjfDmSc5OrxwNaf7xmPJ5lpmF11J7kuE)
+
+-----
+
 In order to use butterfly you need to install [OpenFOAM for Windows](http://www.openfoam.com/download/install-binary-windows.php).The current release of Butterfly works with **OpenFOAM v1612+** which can be downloaded from [this page](http://www.openfoam.com/download/release-history.php). Once you download the file, follow the installation instruction from [this page](http://www.openfoam.com/download/install-binary-windows.php).
 
 ![OpenFOAM for Windows](./img/openfoam_for_Windows.PNG)
