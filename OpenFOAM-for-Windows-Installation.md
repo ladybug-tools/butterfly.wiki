@@ -1,6 +1,6 @@
 ### Read below or click on the image below to watch the video on YouTube
 
-[![Click to watch the video](https://img.youtube.com/vi/e90FyyfVbe0/0.jpg)](https://www.youtube.com/playlist?list=PLkjfDmSc5OrxwNaf7xmPJ5lpmF11J7kuE)
+[![Click to watch the video](https://img.youtube.com/vi/e90FyyfVbe0/0.jpg)](https://www.youtube.com/watch?v=e90FyyfVbe0&list=PLkjfDmSc5OrxwNaf7xmPJ5lpmF11J7kuE)
 
 -----
 
