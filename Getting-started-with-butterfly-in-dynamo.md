@@ -1,3 +1,9 @@
+### Read below or click on the image below to watch the video on YouTube
+
+[![Click to watch the video](https://img.youtube.com/vi/Lj67cvqaUQs/0.jpg)](https://www.youtube.com/watch?v=Lj67cvqaUQs&list=PLkjfDmSc5Orwm25oLj3cddDKR8SOXUP5l)
+
+-----
+
 ## 1. Introduction
 
 Butterfly is python library to create and execute OpenFOAM cases. This page discusses how you can use butterfly from the Butterfly plugin for [Dynamo](http://dynamobim.org/). We appreciate your comments. Let us know your thoughts on [github](https://github.com/ladybug-tools/butterfly/issues/new).
