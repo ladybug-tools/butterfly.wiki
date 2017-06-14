@@ -31,7 +31,7 @@ Once the download is completed successfully you should see butterfly tab added t
 > **In order to butterfly you must run Rhino as an administrator. If you haven't run Rhino as administrator, close Rhino and Grasshopper and run Rhino as administrator.**
 
 ## 3. Getting Started with Butterfly
-A number of sample files are [available on GitHub](https://github.com/ladybug-tools/butterfly-plus/tree/master/plugin/grasshopper/samplefiles) which demonstrate different approaches to use butterfly. Here we cover the two most typical workflows for preparing you model in Butterfly. The process of meshing and running the analysis is the same for both workflows.
+A number of sample files are [available on GitHub](https://github.com/ladybug-tools/butterfly-plus/tree/master/plugin/grasshopper/examplefiles) which demonstrate different approaches to use butterfly. Here we cover the two most typical workflows for preparing you model in Butterfly. The process of meshing and running the analysis is the same for both workflows.
 
 ### 3.1. Preparing the case
 First step is to prepare the OpenFOAM case folder. The process is explained for outdoor and indoor analysis separately.
