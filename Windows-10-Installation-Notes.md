@@ -8,7 +8,12 @@
 cd /c/ 
 cd 'Program Files (x86)'
 cd ESI/OpenFOAM/1612/Windows/Scripts
-docker load -i of_v1612plus_centos66.tar
+docker load -i of_v1612plus_centos66.tar //version 1612
+```
+For version 1706+ the last line will be
+
+```bash
+docker load -i of_v1706_centos73.tar
 ```
 3. Keep `Docker Quick Start Terminal` open, then go to your desktop and find an icon for `OF_Env_Create`. Right click on `OF_Env_Create` and select `Run as administrator`. A new terminal will open which sets up the environment.
 
