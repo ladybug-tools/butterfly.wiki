@@ -5,10 +5,10 @@
 2. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window, type the following commands and hit enter after each line item:
 
 ```bash
-cd /c/ 
+cd c\
 cd 'Program Files (x86)'
 cd ESI/OpenFOAM/1612/Windows/Scripts
-docker load -i of_v1612plus_centos66.tar //version 1612
+docker load -i of_v1612plus_centos66.tar
 ```
 For version 1706+ the last line will be
 
