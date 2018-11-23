@@ -1,6 +1,6 @@
 # **Installing OpenFoam on a PC using Windows 10**
 
-1. Install [OpenFOAM 1.612]((https://sourceforge.net/projects/openfoamplus/files/v1612%2B/)). Do NOT run `OF_Env_Create` yet!
+1. Install [OpenFOAM 1.612](https://sourceforge.net/projects/openfoamplus/files/v1612%2B/). Do NOT run `OF_Env_Create` yet!
 
 2. Uninstall Oracle VM VirtualBox 5.1, and install [Oracle VM VirtualBox 5.2.22](https://www.virtualbox.org/wiki/Downloads) instead.
 
