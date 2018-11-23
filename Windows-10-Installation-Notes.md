@@ -1,11 +1,15 @@
 # **Installing OpenFoam on a PC using Windows 10**
 
-1. If you haven't installed OpenFOAM already check the [OpenFOAM installation page] and install OpenFOAM.
+1. Install [OpenFOAM 1.612] (https://sourceforge.net/projects/openfoamplus/files/v1612%2B/). Do NOT run `OF_Env_Create` yet!
 
-2. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window, type the following commands and hit enter after each line item:
+2. Uninstall Oracle VM VirtualBox 5.1, and install [Oracle VM VirtualBox 5.2.22](https://www.virtualbox.org/wiki/Downloads) instead.
+
+3. Find "Docker Quick Start Terminal" on your desktop and double click on it. If you get an error message, right click and select "Run as administrator". You should see a black window with "Start interactive shell" in white text. Once you have this window, type the following commands and hit enter after each line item:
 
 ```bash
 cd \c\
+cd ..
+cd ..
 cd 'Program Files (x86)'
 cd ESI/OpenFOAM/1612/Windows/Scripts
 docker load -i of_v1612plus_centos66.tar
