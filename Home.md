@@ -3,13 +3,7 @@
 # Getting Started with Butterfly
 
 ## 1. Installing OpenFOAM
-- [Installing OpenFOAM](https://github.com/ladybug-tools/butterfly/wiki/OpenFOAM-for-Windows-Installation)
-
-### 1.1 Installation Notes for Windows 10 Users
-
-- [PC](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes)
-
-- [Mac](https://github.com/ladybug-tools/butterfly/wiki/Windows-10-Installation-Notes-on-Mac)
+- [Installing blueCFD-Core](https://github.com/ladybug-tools/butterfly/wiki/blueCFD-Core-(OpenFOAM)-Installation)
 
 ## 2. Installing Butterfly plugin
 ### 2.1. Grasshopper
