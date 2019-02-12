@@ -16,8 +16,11 @@ To run blueCDF-Core, you must:
 1. Run the blueCDF-Core executable, which is download-able from [this page](http://bluecfd.github.io/Core/Downloads/#bluecfd-core-2017-2). It is ok to use default installation options for everything, though you may want to customize some of them.  The video above explains what many of these options are.  Please note that the installation process can take several minutes.
 
 2. When the installation is complete, you will see the following shortcuts on your desktop:
+
 ![image](https://user-images.githubusercontent.com/5567574/52673039-8bdaa600-2eed-11e9-9a2a-480690c2110f.png)
-Please click on the one labeled `blueCFD-Core 2017 (Start Menu)`. You will see the following shortcuts appear:
+
+Click on the one labeled `blueCFD-Core 2017 (Start Menu)`. You will see the following shortcuts appear:
+
 ![image](https://user-images.githubusercontent.com/5567574/52673134-ce03e780-2eed-11e9-9fd6-a40df7451bf4.png)
 
 3. Right-click on the `blueCFD-Core terminal` shortcut and select "Run as administrator."  A terminal will pop up and a series of commands will run.
