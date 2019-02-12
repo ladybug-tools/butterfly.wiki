@@ -9,7 +9,7 @@
 ### 2.1. Grasshopper
 - [Introduction](https://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#1-introduction)
 
-- [Installing Butterfly](hhttps://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#2-installing-butterfly)
+- [Installing Butterfly](https://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#2-installing-butterfly)
 
 - [Getting Started with Butterfly](https://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#3-getting-started-with-butterfly)
 
