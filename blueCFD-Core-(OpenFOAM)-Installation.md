@@ -10,7 +10,7 @@ In order to use butterfly, you need to install [blueCFD-Core](http://bluecfd.git
 To run blueCDF-Core, you must:
 * Be running Windows 10 or Windows 7
 * Be running the 64-bit version of the operating system
-* Have administration privileges
+* Have administrator privileges
 
 ## Installation Procedure
 1. Run the blueCDF-Core executable, which is download-able from [this page](http://bluecfd.github.io/Core/Downloads/#bluecfd-core-2017-2). It is ok to use default installation options for everything, though you may want to customize some of them.  The video above explains what many of these options are.  Please note that the installation process can take several minutes.
