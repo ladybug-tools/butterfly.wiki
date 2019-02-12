@@ -3,39 +3,39 @@
 # Getting Started with Butterfly
 
 ## 1. Installing OpenFOAM
-- [Installing blueCFD-Core](https://github.com/ladybug-tools/butterfly/wiki/blueCFD-Core-(OpenFOAM)-Installation)
+- [Installing blueCFD-Core](https://github.com/ladybug-tools/butterfly/wiki/1.-blueCFD-Core-(OpenFOAM)-Installation)
 
 ## 2. Installing Butterfly plugin
 ### 2.1. Grasshopper
-- [Introduction](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#1-introduction)
+- [Introduction](https://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#1-introduction)
 
-- [Installing Butterfly](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#2-installing-butterfly)
+- [Installing Butterfly](hhttps://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#2-installing-butterfly)
 
-- [Getting Started with Butterfly](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#3-getting-started-with-butterfly)
+- [Getting Started with Butterfly](https://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#3-getting-started-with-butterfly)
 
-- [Comments, suggestions, bugs](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#4-comments-suggestions-bugs)
+- [Comments, suggestions, bugs](https://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#4-comments-suggestions-bugs)
 
-- [Do you Python?](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-grasshopper#5-do-you-python)
+- [Do you Python?](https://github.com/ladybug-tools/butterfly/wiki/2.1.-Getting-started-with-butterfly-in-grasshopper#5-do-you-python)
 
 ### 2.2. Dynamo
 
-- [Introduction](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#1-introduction)
+- [Introduction](https://github.com/ladybug-tools/butterfly/wiki/2.2.-Getting-started-with-butterfly-in-dynamo#1-introduction)
 
-- [Installing Butterfly](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-1-installing-butterfly)
+- [Installing Butterfly](https://github.com/ladybug-tools/butterfly/wiki/2.2.-Getting-started-with-butterfly-in-dynamo#2-1-installing-butterfly)
 
-- [Installing MeshToolkit](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#2-2-installing-meshtoolkit)
+- [Installing MeshToolkit](https://github.com/ladybug-tools/butterfly/wiki/2.2.-Getting-started-with-butterfly-in-dynamo#2-2-installing-meshtoolkit)
 
-- [Getting Started with Butterfly](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#3-getting-started-with-butterfly)
+- [Getting Started with Butterfly](https://github.com/ladybug-tools/butterfly/wiki/2.2.-Getting-started-with-butterfly-in-dynamo#3-getting-started-with-butterfly)
 
-- [Comments, suggestions, bugs](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#4-comments-suggestions-bugs)
+- [Comments, suggestions, bugs](https://github.com/ladybug-tools/butterfly/wiki/2.2.-Getting-started-with-butterfly-in-dynamo#4-comments-suggestions-bugs)
 
-- [Do you Python?](https://github.com/ladybug-tools/butterfly/wiki/Getting-started-with-butterfly-in-dynamo#5-do-you-python)
+- [Do you Python?](https://github.com/ladybug-tools/butterfly/wiki/2.2.-Getting-started-with-butterfly-in-dynamo#5-do-you-python)
 
 ## 3. Learning Resources
 
-- [Architectural Aerodynamics](https://github.com/ladybug-tools/butterfly/wiki/Learning-Resources#architectural-aerodynamics)
+- [Architectural Aerodynamics](https://github.com/ladybug-tools/butterfly/wiki/3.-Learning-Resources#architectural-aerodynamics)
 
-- [CFD and OpenFOAM](https://github.com/ladybug-tools/butterfly/wiki/Learning-Resources#cfd-and-openfoam)
+- [CFD and OpenFOAM](https://github.com/ladybug-tools/butterfly/wiki/3.-Learning-Resources#cfd-and-openfoam)
 
 ## 4. API documentation
 
